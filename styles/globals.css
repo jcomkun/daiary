@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #fdfcf8;
+  --bg-card: #ffffff;
+  --text-primary: #2d2a24;
+  --text-secondary: #6b6560;
+  --accent: #8b7355;
+  --accent-light: #d4c5a9;
+  --border: #e8e2d9;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.prose-diary h1,
+.prose-diary h2,
+.prose-diary h3 {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.prose-diary p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
